@@ -1,0 +1,47 @@
+{
+  "schema": "coraos.app.v1",
+  "id": "qishui-music",
+  "name": "汽水音乐",
+  "description": "Apple Music 沉浸黑胶舞台与逐字动态歌词 · 场景电台与个性化推荐，支持退回桌面后台连播。",
+  "category": "音乐电台",
+  "version": "1.0.0",
+  "author": "xpfyg",
+  "license": "GPL-3.0-or-later",
+  "tint": "#FA243C",
+  "runtime": "cora-react",
+  "entry": "dist/bundle.js",
+  "style": "dist/style.css",
+  "icon": "assets/bg.svg",
+  "iconLayers": [
+    {
+      "src": "assets/bg.svg",
+      "depth": 0
+    },
+    {
+      "src": "assets/front.svg",
+      "depth": 1.25
+    }
+  ],
+  "i18n": {
+    "zh-CN": {
+      "name": "汽水音乐",
+      "description": "大屏沉浸音乐播放器 · 逐字歌词与后台常驻播控。",
+      "category": "音乐娱乐"
+    },
+    "zh-TW": {
+      "name": "汽水音樂",
+      "description": "大螢幕沉浸音樂播放器 · 逐字歌詞與背景播控。",
+      "category": "音樂娛樂"
+    },
+    "en": {
+      "name": "Qishui Music",
+      "description": "Immersive living-room music player with live lyrics & background control.",
+      "category": "Music"
+    },
+    "ja": {
+      "name": "汽水音楽",
+      "description": "歌詞同期・バックグラウンド操作対応の TV 音楽プレイヤー。",
+      "category": "ミュージック"
+    }
+  }
+}
