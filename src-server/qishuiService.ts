@@ -1296,7 +1296,7 @@ export function createAppService(ctx: { userDataDir: string; safeStorage?: SafeS
   const svc = new QishuiService(ctx.userDataDir, ctx.safeStorage ?? null);
   return {
     handleRequest: (operation: string, params: Record<string, unknown> = {}) =>
-      svc.handleRequest(operation, params)
+      svc.request(operation as QishuiOperation, params)
   };
 }
 

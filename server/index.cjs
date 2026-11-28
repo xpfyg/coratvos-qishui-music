@@ -1109,7 +1109,7 @@ var QishuiService = class {
 function createAppService(ctx) {
   const svc = new QishuiService(ctx.userDataDir, ctx.safeStorage ?? null);
   return {
-    handleRequest: (operation, params = {}) => svc.handleRequest(operation, params)
+    handleRequest: (operation, params = {}) => svc.request(operation, params)
   };
 }
 // Annotate the CommonJS export names for ESM import in node:
