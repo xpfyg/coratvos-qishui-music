@@ -178,7 +178,7 @@ function et(e) {
 }
 async function L(e, i = {}) {
   var a;
-  const r = await fetch("/api/qishui", {
+  const r = await fetch("/api/app-rpc/qishui-music", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ operation: e, params: i })

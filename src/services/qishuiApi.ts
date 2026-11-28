@@ -42,7 +42,7 @@ export async function requestQishui<T = unknown>(
   operation: string,
   params: Record<string, unknown> = {}
 ): Promise<T> {
-  const res = await fetch("/api/qishui", {
+  const res = await fetch("/api/app-rpc/qishui-music", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ operation, params })

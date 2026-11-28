@@ -1,10 +1,11 @@
 {
   "name": "coratvos-qishui-music",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "vite build",
+    "build:server": "node -e \"import('esbuild').then(e => e.build({ entryPoints: ['src-server/qishuiService.ts'], bundle: true, platform: 'node', format: 'cjs', outfile: 'server/index.cjs' }))\"",
+    "build": "npm run build:server && vite build",
     "test": "vitest run"
   },
   "dependencies": {

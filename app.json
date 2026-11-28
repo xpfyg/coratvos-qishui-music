@@ -1,10 +1,10 @@
 {
-  "schema": "coraos.app.v1",
+  "schema": "coraos.app.v2",
   "id": "qishui-music",
   "name": "汽水音乐",
   "description": "Apple Music 沉浸黑胶舞台与逐字动态歌词 · 场景电台与个性化推荐，支持退回桌面后台连播。",
   "category": "音乐电台",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "xpfyg",
   "license": "GPL-3.0-or-later",
   "tint": "#FA243C",
@@ -22,6 +22,27 @@
       "depth": 1.25
     }
   ],
+  "capabilities": [
+    "music-player"
+  ],
+  "serverEntry": "server/index.cjs",
+  "mediaProxy": {
+    "imageHosts": [
+      "byteimg.com",
+      "douyinpic.com",
+      "qishui.com"
+    ],
+    "mediaHosts": [
+      "douyinvod.com",
+      "byteaudio.com",
+      "tos-cn-v-2774c002.obytedance.com"
+    ],
+    "defaultMediaMime": "audio/mp4",
+    "headers": {
+      "Referer": "https://music.douyin.com/",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+    }
+  },
   "i18n": {
     "zh-CN": {
       "name": "汽水音乐",
